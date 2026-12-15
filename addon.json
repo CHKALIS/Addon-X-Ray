@@ -1,0 +1,14 @@
+{
+	"title": "Addon X-Ray - Conflict Detector",
+	"type": "tool",
+	"tags": [ "build" ],
+	"ignore": [
+		"CLAUDE.md",
+		"*.md",
+		".git*",
+		".claude*",
+		"*.psd",
+		"workshop/*",
+		"materials/conflictdetector/demo/*"
+	]
+}
